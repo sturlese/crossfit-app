@@ -1,0 +1,407 @@
+{
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Dial in your setup",
+    "preferences": "Preferences",
+    "app": "App",
+    "language": "Language",
+    "rxLoad": "Rx Load",
+    "weightUnits": "Weights",
+    "heightUnits": "Distance",
+    "male": "Male",
+    "female": "Female",
+    "getSupport": "Get Support",
+    "privacyPolicy": "Privacy Policy",
+    "termsAndConditions": "Terms and Conditions",
+    "deleteAccount": "Delete account",
+    "save": "Save",
+    "logout": "Logout",
+    "loading": "Loading...",
+    "deleteAccountModal": {
+      "title": "Delete Account",
+      "message": "This will delete all your workout history and reset your settings to default values. To permanently delete your account, please contact Support.",
+      "cancel": "Cancel",
+      "deleteData": "Delete Data"
+    }
+  },
+  "generator": {
+    "title": "Auto WOD",
+    "subtitle": "Create a WOD in seconds",
+    "generate": "Create workout",
+    "workoutFormat": "Workout Format",
+    "gearToLeaveOut": "Gear to leave out",
+    "selectEquipment": "Select equipment you don't have access to",
+    "goSoftOn": "Go easy on",
+    "selectBodyAreas": "Select body areas you want to avoid stressing",
+    "materials": "Materials",
+    "timeCap": "Time Cap",
+    "minutes": "minutes",
+    "generating": "Generating...",
+    "optimizing": "Optimizing your workout...",
+    "equipmentRow": {
+      "title": "Equipment",
+      "allAvailable": "All equipment available",
+      "noneSelected": "No equipment selected",
+      "available": "{{available}} of {{total}} available",
+      "accessibilityLabel": "Equipment selection",
+      "accessibilityHint": "Tap to configure available equipment"
+    },
+    "equipmentSheet": {
+      "title": "Available Equipment",
+      "subtitle": "{{available}} of {{total}} selected",
+      "selectAll": "Select all",
+      "deselectAll": "Deselect all"
+    },
+    "softOnRow": {
+      "noneSelected": "No restrictions"
+    },
+    "softOnInfo": "Select body zones you prefer not to stress during the workout"
+  },
+  "workout": {
+    "warmup": "Warm-up",
+    "warmup.general": "GENERAL",
+    "warmup.specific": "SPECIFIC",
+    "warmup.hint": "Show warm-up exercises in full screen",
+    "warmup.open": "Open warm-up",
+    "warmup.close": "Close warm-up"
+  },
+  "activeWorkout": {
+    "workoutWillStartIn": "Workout will start in",
+    "elapsedTime": "Elapsed Time",
+    "timeRemaining": "Time Remaining",
+    "pause": "Pause",
+    "resume": "Resume",
+    "finish": "Finish",
+    "finishWorkout": "Finish Workout",
+    "ofMinutes": "of",
+    "minutes": "minutes",
+    "todaysWod": "Today's WOD",
+    "saveWorkoutQuestion": "Do you want to save this workout to your history or discard it?",
+    "commentPlaceholder": "E.g. 5 rounds + 12 reps · Felt good",
+    "save": "Save",
+    "discard": "Discard",
+    "saving": "Saving...",
+    "workoutSaved": "Workout saved to history"
+  },
+  "history": {
+    "title": "History",
+    "subtitle": "Proof of grind",
+    "noWorkouts": "No workouts completed yet",
+    "startGenerating": "Start generating workouts to see them here",
+    "loading": "Loading workouts...",
+    "rounds": "rounds",
+    "reps": "reps",
+    "calendar": {
+      "today": "Today",
+      "viewCalendar": "Cal",
+      "viewList": "List",
+      "noWorkoutsOnDay": "Rest day",
+      "workoutsOnDay": "{{count}} workout",
+      "workoutsOnDay_plural": "{{count}} workouts",
+      "streak": "day streak",
+      "bestStreak": "Best: {{count}}",
+      "weekdays": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      },
+      "months": {
+        "january": "January",
+        "february": "February",
+        "march": "March",
+        "april": "April",
+        "may": "May",
+        "june": "June",
+        "july": "July",
+        "august": "August",
+        "september": "September",
+        "october": "October",
+        "november": "November",
+        "december": "December"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signInWithGoogle": "Sign in with Google",
+    "signInWithApple": "Sign in with Apple",
+    "devLogin": "Dev Login",
+    "welcome": "Welcome to CrossFit WOD Generator",
+    "getStarted": "Get started with your personalized workouts"
+  },
+  "wodResult": {
+    "title": "Your WOD",
+    "subtitle": "Ready to crush it?",
+    "exercises": "Exercises",
+    "timeOn": "Start workout",
+    "crankAnother": "Crank Another",
+    "generating": "Generating...",
+    "back": "Back",
+    "reps": "reps",
+    "rounds": "rounds",
+    "min": "min"
+  },
+  "loader": {
+    "globalTitle": "Creating WOD",
+    "optimizingTitle": "Optimizing your WOD",
+    "optimizingSubtitle": "Our AI trainer is adjusting repetitions to maximize your performance..."
+  },
+  "common": {
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "save": "Save",
+    "decrease": "Decrease",
+    "increase": "Increase",
+    "retry": "Retry"
+  },
+  "editWod": {
+    "editReps": "Edit Reps",
+    "editWeight": "Edit Weight",
+    "editCalories": "Edit Calories",
+    "editDistance": "Edit Distance",
+    "editTimeCap": "Edit Time",
+    "editRounds": "Edit Rounds",
+    "validValues": "Valid",
+    "reps": "reps",
+    "minutes": "min",
+    "rounds": "rounds",
+    "tapToEditHint": "Tap values to adjust times, weights, distances, calories or reps"
+  },
+  "materials": {
+    "barbell": "Barbell",
+    "dumbbell": "Dumbbell",
+    "kettlebell": "Kettlebell",
+    "pullupBar": "Pull-up Bar",
+    "rings": "Rings",
+    "box": "Box",
+    "rope": "Rope",
+    "medicineBall": "Medicine Ball",
+    "bike": "Bike",
+    "rower": "Rower",
+    "skiErg": "Ski Erg",
+    "rig": "Rig",
+    "ghd": "GHD",
+    "jumpRope": "Jump Rope",
+    "none": "Bodyweight"
+  },
+  "bodyParts": {
+    "shoulders": "Shoulders",
+    "back": "Lumbar",
+    "chest": "Chest",
+    "arms": "Arms",
+    "legs": "Knees",
+    "core": "Core",
+    "cardio": "Cardio"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome to Chalk",
+      "subtitle": "Your training starts here",
+      "valuePoint1": "Generate personalized WODs in seconds",
+      "valuePoint2": "Create and save your own workouts",
+      "valuePoint3": "Track your progress day by day",
+      "letsStart": "Let's personalize your experience"
+    },
+    "experienceLevel": {
+      "title": "What's your CrossFit experience?",
+      "subtitle": "This helps us tailor workout complexity to your level",
+      "beginner": "Beginner",
+      "beginnerDesc": "New to CrossFit or functional training",
+      "intermediate": "Intermediate",
+      "intermediateDesc": "Familiar with most movements and techniques",
+      "advanced": "Advanced",
+      "advancedDesc": "Experienced with complex movements and high intensity"
+    },
+    "fitnessGoal": {
+      "title": "What's your main fitness goal?",
+      "subtitle": "This helps us personalize your workout recommendations",
+      "endurance": "Build Endurance",
+      "enduranceDesc": "Improve cardiovascular capacity and stamina",
+      "strength": "Gain Strength",
+      "strengthDesc": "Build muscle and increase lifting capacity",
+      "fatLoss": "Burn Fat",
+      "fatLossDesc": "High intensity workouts to maximize calorie burn",
+      "maintenance": "Stay Fit",
+      "maintenanceDesc": "Maintain current fitness with balanced workouts"
+    },
+    "rxLoads": {
+      "title": "Which Rx loads do you prefer?",
+      "subtitle": "This affects the suggested weights in your workouts",
+      "male": "Male Rx",
+      "female": "Female Rx",
+      "maleHint": "Standard CrossFit prescribed weights for men",
+      "femaleHint": "Standard CrossFit prescribed weights for women",
+      "infoText": "Rx (prescribed) loads are the standard weights used in CrossFit competitions. You can always scale during workouts."
+    },
+    "equipment": {
+      "title": "What equipment do you have access to?",
+      "subtitle": "We'll only include exercises you can do",
+      "selectAll": "Select all",
+      "deselectAll": "Clear all",
+      "infoText": "Don't worry, you can change this anytime in settings. Unselected equipment will be excluded from your generated workouts."
+    },
+    "units": {
+      "title": "Choose your preferred units",
+      "subtitle": "We'll display all weights and distances in these units",
+      "weightLabel": "Weight",
+      "distanceLabel": "Distance",
+      "kg": "kg",
+      "lbs": "lbs",
+      "km": "km",
+      "miles": "mi",
+      "weight": {
+        "title": "Weight units",
+        "kg": "Kilograms (kg)",
+        "lbs": "Pounds (lbs)"
+      },
+      "distance": {
+        "title": "Distance units",
+        "km": "Kilometers (km)",
+        "miles": "Miles"
+      }
+    },
+    "featureTour": {
+      "title": "What you can do",
+      "subtitle": "Three powerful tools at your fingertips",
+      "swipeHint": "Swipe to explore",
+      "generator": {
+        "title": "Generate WODs",
+        "description": "Get workouts in seconds, personalized to your goals and available equipment."
+      },
+      "myWods": {
+        "title": "Create Your Own",
+        "description": "Build custom workouts exactly how you want them. Choose the format, add exercises, and save for later."
+      },
+      "history": {
+        "title": "Track Progress",
+        "description": "Review your completed workouts, see your consistency, and watch your fitness journey unfold."
+      }
+    },
+    "firstAction": {
+      "title": "What would you like to do first?",
+      "subtitle": "Choose how you want to start your journey",
+      "hint": "You can always change your mind later",
+      "generate": {
+        "title": "Generate a WOD",
+        "description": "Get a workout in seconds"
+      },
+      "create": {
+        "title": "Create My Own",
+        "description": "Build a custom workout from scratch"
+      },
+      "explore": {
+        "title": "Just Explore",
+        "description": "Look around and get familiar"
+      }
+    },
+    "continue": "Continue",
+    "finish": "Let's Go",
+    "step": "Step {{current}} of {{total}}"
+  },
+  "myWods": {
+    "title": "Manual WOD",
+    "subtitle": "Create the WOD your way",
+    "loading": "Loading workouts...",
+    "emptyTitle": "No custom workouts yet",
+    "emptyDescription": "Create your own workouts to train exactly how you want. Choose the format, add exercises, and save them for later.",
+    "createFirst": "Create Your First WOD",
+    "workoutsCount": "workouts saved",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "daysAgo": "{{count}} days ago",
+    "weeksAgo": "{{count}} weeks ago",
+    "monthsAgo": "{{count}} months ago",
+    "lastUsed": "Last used",
+    "startWorkout": "Start Workout",
+    "editWorkout": "Edit Workout",
+    "duplicateWorkout": "Duplicate Workout",
+    "deleteWorkout": "Delete Workout",
+    "duplicateError": "Could not duplicate workout",
+    "deleteError": "Could not delete workout",
+    "deleteConfirmTitle": "Delete Workout?",
+    "deleteConfirmMessage": "\"{{name}}\" will be permanently deleted. This action cannot be undone.",
+    "workoutNotFound": "Workout not found",
+    "loadError": "Could not load workouts",
+    "tapToStart": "Double tap to start this workout",
+    "moreOptions": "More options",
+    "openMenuHint": "Double tap to open workout menu",
+    "unnamedWorkout": "Unnamed workout",
+    "createNew": "Create new workout"
+  },
+  "workoutBuilder": {
+    "createTitle": "Create WOD",
+    "editTitle": "Edit WOD",
+    "step": "Step {{current}} of {{total}}",
+    "stepType": "Workout Type",
+    "stepConfig": "Configuration",
+    "stepExercises": "Exercises",
+    "stepReview": "Review",
+    "selectType": "What type of workout?",
+    "amrapDescription": "As Many Rounds As Possible in a set time",
+    "emomDescription": "Every Minute On the Minute",
+    "forTimeDescription": "Complete rounds as fast as possible",
+    "configTime": "How long?",
+    "configRounds": "How many rounds?",
+    "minutes": "minutes",
+    "rounds": "rounds",
+    "quickSelect": "Quick select",
+    "emomHint": "Time must be a multiple of the number of exercises",
+    "emomDivisibleError": "Minutes must be divisible by the number of exercises",
+    "exercisesPlaceholder": "Exercise selection coming in next sprint",
+    "reviewPlaceholder": "Review and save coming in Sprint 6",
+    "back": "Back",
+    "next": "Next",
+    "save": "Save",
+    "workoutName": "Workout Name",
+    "nameHint": "Optional - a name will be generated if left empty",
+    "namePlaceholder": "e.g., Morning Crusher",
+    "useSuggested": "Use suggested",
+    "duration": "Duration",
+    "totalRounds": "Total Rounds",
+    "exerciseCount": "Exercises",
+    "exercises": "Exercises",
+    "validationErrors": "Please fix the following",
+    "readyToSave": "Ready to save!",
+    "saving": "Saving workout...",
+    "saveError": "Could not save workout. Please try again.",
+    "resumeDraftTitle": "Resume Draft?",
+    "resumeDraftMessage": "You have an unsaved workout draft. Would you like to continue where you left off?",
+    "resumeDraft": "Resume",
+    "startFresh": "Start Fresh"
+  },
+  "exerciseSelector": {
+    "allCategories": "All",
+    "category": {
+      "weightlifting": "Weightlifting",
+      "gymnastics": "Gymnastics",
+      "monostructural": "Cardio"
+    },
+    "searchPlaceholder": "Search exercises...",
+    "exercisesFound": "exercises",
+    "loading": "Loading exercises...",
+    "noResults": "No exercises found",
+    "tryDifferentSearch": "Try a different search or category",
+    "configureExercise": "Configure Exercise",
+    "reps": "Reps",
+    "weight": "Weight",
+    "weightOptional": "Optional - leave empty for bodyweight",
+    "value": "Value",
+    "calories": "Calories",
+    "meters": "Meters",
+    "addExercise": "Add Exercise",
+    "yourWorkout": "Your Workout"
+  }
+}

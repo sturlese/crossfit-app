@@ -1,0 +1,403 @@
+{
+  "settings": {
+    "title": "Impostazioni",
+    "subtitle": "Configura la tua configurazione",
+    "preferences": "Preferenze",
+    "app": "Applicazione",
+    "language": "Lingua",
+    "rxLoad": "Carico Rx",
+    "weightUnits": "Peso",
+    "heightUnits": "Distanza",
+    "male": "Maschio",
+    "female": "Femmina",
+    "getSupport": "Ottieni Supporto",
+    "privacyPolicy": "Politica della Privacy",
+    "termsAndConditions": "Termini e Condizioni",
+    "deleteAccount": "Elimina account",
+    "save": "Salva",
+    "logout": "Disconnetti",
+    "loading": "Caricamento...",
+    "deleteAccountModal": {
+      "title": "Elimina Account",
+      "message": "Questo eliminerà tutta la cronologia dei tuoi allenamenti e ripristinerà le impostazioni ai valori predefiniti. Per eliminare permanentemente il tuo account, contatta il Supporto.",
+      "cancel": "Annulla",
+      "deleteData": "Elimina Dati"
+    }
+  },
+  "generator": {
+    "title": "Auto WOD",
+    "subtitle": "Crea un WOD in pochi secondi",
+    "generate": "Crea workout",
+    "workoutFormat": "Formato Allenamento",
+    "gearToLeaveOut": "Attrezzatura da escludere",
+    "selectEquipment": "Seleziona l'attrezzatura a cui non hai accesso",
+    "goSoftOn": "Vai piano su",
+    "selectBodyAreas": "Seleziona le aree del corpo che vuoi evitare di sollecitare",
+    "materials": "Materiali",
+    "timeCap": "Limite di Tempo",
+    "minutes": "minuti",
+    "generating": "Generando...",
+    "optimizing": "Ottimizzando il tuo allenamento...",
+    "equipmentRow": {
+      "title": "Attrezzatura",
+      "allAvailable": "Tutta l'attrezzatura disponibile",
+      "noneSelected": "Nessuna attrezzatura selezionata",
+      "available": "{{available}} di {{total}} disponibili",
+      "accessibilityLabel": "Selezione attrezzatura",
+      "accessibilityHint": "Tocca per configurare l'attrezzatura disponibile"
+    },
+    "equipmentSheet": {
+      "title": "Attrezzatura Disponibile",
+      "subtitle": "{{available}} di {{total}} selezionati",
+      "selectAll": "Seleziona tutto",
+      "deselectAll": "Deseleziona tutto"
+    }
+  },
+  "workout": {
+    "warmup": "Riscaldamento",
+    "warmup.general": "GENERALE",
+    "warmup.specific": "SPECIFICO",
+    "warmup.hint": "Mostra esercizi di riscaldamento a schermo intero",
+    "warmup.open": "Apri riscaldamento",
+    "warmup.close": "Chiudi riscaldamento"
+  },
+  "activeWorkout": {
+    "workoutWillStartIn": "L'allenamento inizierà tra",
+    "elapsedTime": "Tempo Trascorso",
+    "timeRemaining": "Tempo Rimanente",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "finish": "Finisci",
+    "finishWorkout": "Termina Allenamento",
+    "ofMinutes": "di",
+    "minutes": "minuti",
+    "todaysWod": "WOD di Oggi",
+    "saveWorkoutQuestion": "Vuoi salvare questo allenamento nella tua cronologia o scartarlo?",
+    "commentPlaceholder": "Es. 5 round + 12 reps · Mi sentivo bene",
+    "save": "Salva",
+    "discard": "Scarta",
+    "saving": "Salvando...",
+    "workoutSaved": "Allenamento salvato nella cronologia"
+  },
+  "history": {
+    "title": "Cronologia",
+    "subtitle": "Prova del duro lavoro",
+    "noWorkouts": "Nessun allenamento completato ancora",
+    "startGenerating": "Inizia a generare allenamenti per vederli qui",
+    "loading": "Caricando allenamenti...",
+    "rounds": "round",
+    "reps": "reps",
+    "calendar": {
+      "today": "Oggi",
+      "viewCalendar": "Cal",
+      "viewList": "Lista",
+      "noWorkoutsOnDay": "Giorno di riposo",
+      "workoutsOnDay": "{{count}} allenamento",
+      "workoutsOnDay_plural": "{{count}} allenamenti",
+      "streak": "giorni di serie",
+      "bestStreak": "Migliore: {{count}}",
+      "weekdays": {
+        "mon": "Lun",
+        "tue": "Mar",
+        "wed": "Mer",
+        "thu": "Gio",
+        "fri": "Ven",
+        "sat": "Sab",
+        "sun": "Dom"
+      },
+      "months": {
+        "january": "Gennaio",
+        "february": "Febbraio",
+        "march": "Marzo",
+        "april": "Aprile",
+        "may": "Maggio",
+        "june": "Giugno",
+        "july": "Luglio",
+        "august": "Agosto",
+        "september": "Settembre",
+        "october": "Ottobre",
+        "november": "Novembre",
+        "december": "Dicembre"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "Accedi",
+    "signInWithGoogle": "Accedi con Google",
+    "signInWithApple": "Accedi con Apple",
+    "devLogin": "Login Sviluppatore",
+    "welcome": "Benvenuto al Generatore WOD Cross-Training",
+    "getStarted": "Inizia con i tuoi allenamenti personalizzati"
+  },
+  "wodResult": {
+    "title": "Il Tuo WOD",
+    "subtitle": "Pronto a spaccare tutto?",
+    "exercises": "Esercizi",
+    "timeOn": "Inizia allenamento",
+    "crankAnother": "Un Altro WOD",
+    "generating": "Generando...",
+    "back": "Indietro",
+    "reps": "reps",
+    "rounds": "round",
+    "min": "min"
+  },
+  "loader": {
+    "globalTitle": "Creazione WOD",
+    "optimizingTitle": "Ottimizzando il tuo WOD",
+    "optimizingSubtitle": "Il nostro allenatore IA sta regolando le ripetizioni per massimizzare le tue prestazioni..."
+  },
+  "common": {
+    "error": "Errore",
+    "success": "Successo",
+    "cancel": "Annulla",
+    "delete": "Elimina",
+    "ok": "OK",
+    "yes": "Sì",
+    "no": "No",
+    "close": "Chiudi",
+    "back": "Indietro",
+    "next": "Avanti",
+    "done": "Fatto",
+    "save": "Salva",
+    "decrease": "Diminuisci",
+    "increase": "Aumenta",
+    "retry": "Riprova"
+  },
+  "editWod": {
+    "editReps": "Modifica Reps",
+    "editWeight": "Modifica Peso",
+    "editCalories": "Modifica Calorie",
+    "editDistance": "Modifica Distanza",
+    "editTimeCap": "Modifica Tempo",
+    "editRounds": "Modifica Round",
+    "validValues": "Validi",
+    "reps": "reps",
+    "minutes": "min",
+    "rounds": "round",
+    "tapToEditHint": "Tocca i valori per regolare tempi, pesi, distanze, calorie o reps"
+  },
+  "materials": {
+    "barbell": "Bilanciere",
+    "dumbbell": "Manubrio",
+    "kettlebell": "Kettlebell",
+    "pullupBar": "Sbarra per Trazioni",
+    "rings": "Anelli",
+    "box": "Box",
+    "rope": "Corda",
+    "medicineBall": "Palla Medica",
+    "bike": "Bicicletta",
+    "rower": "Vogatore",
+    "skiErg": "Ski Erg",
+    "rig": "Gabbia",
+    "ghd": "GHD",
+    "jumpRope": "Corda salti",
+    "none": "Peso Corporeo"
+  },
+  "bodyParts": {
+    "shoulders": "Spalle",
+    "back": "Lombare",
+    "chest": "Petto",
+    "arms": "Braccia",
+    "legs": "Ginocchio",
+    "core": "Core",
+    "cardio": "Cardio"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Benvenuto su Chalk",
+      "subtitle": "Il tuo allenamento inizia qui",
+      "valuePoint1": "Genera WOD personalizzati in pochi secondi",
+      "valuePoint2": "Crea e salva i tuoi allenamenti",
+      "valuePoint3": "Monitora i tuoi progressi giorno per giorno",
+      "letsStart": "Personalizziamo la tua esperienza"
+    },
+    "experienceLevel": {
+      "title": "Qual è la tua esperienza in CrossFit?",
+      "subtitle": "Questo ci aiuta ad adattare la complessità degli allenamenti al tuo livello",
+      "beginner": "Principiante",
+      "beginnerDesc": "Nuovo al CrossFit o all'allenamento funzionale",
+      "intermediate": "Intermedio",
+      "intermediateDesc": "Familiare con la maggior parte dei movimenti e tecniche",
+      "advanced": "Avanzato",
+      "advancedDesc": "Esperto con movimenti complessi e alta intensità"
+    },
+    "fitnessGoal": {
+      "title": "Qual è il tuo obiettivo principale?",
+      "subtitle": "Questo ci aiuta a personalizzare i tuoi consigli di allenamento",
+      "endurance": "Migliorare la Resistenza",
+      "enduranceDesc": "Migliorare la capacità cardiovascolare e la resistenza",
+      "strength": "Aumentare la Forza",
+      "strengthDesc": "Sviluppare i muscoli e aumentare la capacità di sollevamento",
+      "fatLoss": "Bruciare Grassi",
+      "fatLossDesc": "Allenamenti ad alta intensità per massimizzare le calorie bruciate",
+      "maintenance": "Mantenersi in Forma",
+      "maintenanceDesc": "Mantenere la forma con allenamenti equilibrati"
+    },
+    "rxLoads": {
+      "title": "Quali carichi Rx preferisci?",
+      "subtitle": "Questo influisce sui pesi suggeriti nei tuoi allenamenti",
+      "male": "Rx Maschile",
+      "female": "Rx Femminile",
+      "maleHint": "Pesi prescritti CrossFit standard per uomini",
+      "femaleHint": "Pesi prescritti CrossFit standard per donne",
+      "infoText": "I carichi Rx (prescritti) sono i pesi standard usati nelle competizioni CrossFit. Puoi sempre scalare durante gli allenamenti."
+    },
+    "equipment": {
+      "title": "A quale attrezzatura hai accesso?",
+      "subtitle": "Includeremo solo esercizi che puoi fare",
+      "selectAll": "Seleziona tutto",
+      "deselectAll": "Cancella tutto",
+      "infoText": "Non preoccuparti, puoi cambiare questo in qualsiasi momento nelle impostazioni. L'attrezzatura non selezionata sarà esclusa dai tuoi allenamenti generati."
+    },
+    "units": {
+      "title": "Scegli le tue unità preferite",
+      "subtitle": "Mostreremo tutti i pesi e le distanze in queste unità",
+      "weightLabel": "Peso",
+      "distanceLabel": "Distanza",
+      "kg": "kg",
+      "lbs": "lbs",
+      "km": "km",
+      "miles": "mi",
+      "weight": {
+        "title": "Unità di peso",
+        "kg": "Chilogrammi (kg)",
+        "lbs": "Libbre (lbs)"
+      },
+      "distance": {
+        "title": "Unità di distanza",
+        "km": "Chilometri (km)",
+        "miles": "Miglia"
+      }
+    },
+    "featureTour": {
+      "title": "Cosa puoi fare",
+      "subtitle": "Tre strumenti potenti a portata di mano",
+      "swipeHint": "Scorri per esplorare",
+      "generator": {
+        "title": "Genera WODs",
+        "description": "Ottieni allenamenti in pochi secondi, personalizzati ai tuoi obiettivi e attrezzatura disponibile."
+      },
+      "myWods": {
+        "title": "Crea i Tuoi",
+        "description": "Costruisci allenamenti personalizzati esattamente come li vuoi. Scegli il formato, aggiungi esercizi e salva."
+      },
+      "history": {
+        "title": "Monitora i Progressi",
+        "description": "Consulta gli allenamenti completati, verifica la tua costanza e osserva il tuo percorso fitness."
+      }
+    },
+    "firstAction": {
+      "title": "Cosa vuoi fare per primo?",
+      "subtitle": "Scegli come iniziare il tuo percorso",
+      "hint": "Puoi sempre cambiare idea più tardi",
+      "generate": {
+        "title": "Genera un WOD",
+        "description": "Ottieni un allenamento in pochi secondi"
+      },
+      "create": {
+        "title": "Crea il Mio",
+        "description": "Costruisci un allenamento personalizzato"
+      },
+      "explore": {
+        "title": "Solo Esplorare",
+        "description": "Guardarsi intorno e familiarizzare"
+      }
+    },
+    "continue": "Continua",
+    "finish": "Andiamo",
+    "step": "Passo {{current}} di {{total}}"
+  },
+  "myWods": {
+    "title": "Manual WOD",
+    "subtitle": "Crea il WOD a modo tuo",
+    "loading": "Caricamento allenamenti...",
+    "emptyTitle": "Nessun WOD personalizzato",
+    "emptyDescription": "Crea i tuoi allenamenti per allenarti esattamente come vuoi. Scegli il formato, aggiungi esercizi e salvali per dopo.",
+    "createFirst": "Crea il Tuo Primo WOD",
+    "workoutsCount": "allenamenti salvati",
+    "today": "Oggi",
+    "yesterday": "Ieri",
+    "daysAgo": "{{count}} giorni fa",
+    "weeksAgo": "{{count}} settimane fa",
+    "monthsAgo": "{{count}} mesi fa",
+    "lastUsed": "Ultimo utilizzo",
+    "startWorkout": "Inizia Allenamento",
+    "editWorkout": "Modifica Allenamento",
+    "duplicateWorkout": "Duplica Allenamento",
+    "deleteWorkout": "Elimina Allenamento",
+    "duplicateError": "Impossibile duplicare l'allenamento",
+    "deleteError": "Impossibile eliminare l'allenamento",
+    "deleteConfirmTitle": "Eliminare Allenamento?",
+    "deleteConfirmMessage": "\"{{name}}\" sarà eliminato permanentemente. Questa azione non può essere annullata.",
+    "workoutNotFound": "Allenamento non trovato",
+    "loadError": "Impossibile caricare gli allenamenti",
+    "tapToStart": "Tocca due volte per iniziare questo allenamento",
+    "moreOptions": "Altre opzioni",
+    "openMenuHint": "Tocca due volte per aprire il menu",
+    "unnamedWorkout": "Allenamento senza nome",
+    "createNew": "Crea nuovo allenamento"
+  },
+  "workoutBuilder": {
+    "createTitle": "Crea WOD",
+    "editTitle": "Modifica WOD",
+    "step": "Passo {{current}} di {{total}}",
+    "stepType": "Tipo di Allenamento",
+    "stepConfig": "Configurazione",
+    "stepExercises": "Esercizi",
+    "stepReview": "Revisione",
+    "selectType": "Che tipo di allenamento?",
+    "amrapDescription": "Quanti più giri possibili in un tempo prestabilito",
+    "emomDescription": "Ogni Minuto al Minuto",
+    "forTimeDescription": "Completa i giri il più velocemente possibile",
+    "configTime": "Quanto tempo?",
+    "configRounds": "Quanti giri?",
+    "minutes": "minuti",
+    "rounds": "giri",
+    "quickSelect": "Selezione rapida",
+    "emomHint": "Il tempo deve essere un multiplo del numero di esercizi",
+    "emomDivisibleError": "I minuti devono essere divisibili per il numero di esercizi",
+    "exercisesPlaceholder": "Selezione esercizi nel prossimo sprint",
+    "reviewPlaceholder": "Revisione e salvataggio nello Sprint 6",
+    "back": "Indietro",
+    "next": "Avanti",
+    "save": "Salva",
+    "workoutName": "Nome Allenamento",
+    "nameHint": "Opzionale - verrà generato un nome se lasciato vuoto",
+    "namePlaceholder": "es., Distruttore Mattutino",
+    "useSuggested": "Usa suggerito",
+    "duration": "Durata",
+    "totalRounds": "Giri Totali",
+    "exerciseCount": "Esercizi",
+    "exercises": "Esercizi",
+    "validationErrors": "Correggi quanto segue",
+    "readyToSave": "Pronto per salvare!",
+    "saving": "Salvataggio...",
+    "saveError": "Impossibile salvare l'allenamento. Riprova.",
+    "resumeDraftTitle": "Riprendere la bozza?",
+    "resumeDraftMessage": "Hai una bozza di allenamento non salvata. Vuoi continuare da dove avevi lasciato?",
+    "resumeDraft": "Riprendi",
+    "startFresh": "Ricomincia"
+  },
+  "exerciseSelector": {
+    "allCategories": "Tutti",
+    "category": {
+      "weightlifting": "Pesistica",
+      "gymnastics": "Ginnastica",
+      "monostructural": "Cardio"
+    },
+    "searchPlaceholder": "Cerca esercizi...",
+    "exercisesFound": "esercizi",
+    "loading": "Caricamento esercizi...",
+    "noResults": "Nessun esercizio trovato",
+    "tryDifferentSearch": "Prova una ricerca o categoria diversa",
+    "configureExercise": "Configura Esercizio",
+    "reps": "Ripetizioni",
+    "weight": "Peso",
+    "weightOptional": "Opzionale - lascia vuoto per peso corporeo",
+    "value": "Valore",
+    "calories": "Calorie",
+    "meters": "Metri",
+    "addExercise": "Aggiungi Esercizio",
+    "yourWorkout": "Il Tuo Allenamento"
+  }
+}

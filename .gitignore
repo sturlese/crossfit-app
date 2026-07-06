@@ -1,0 +1,63 @@
+# Monorepo root .gitignore
+
+# ===================
+# Common
+# ===================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Secrets & signing material (NEVER commit)
+credentials.json
+server_creds.json
+*_creds.json
+*.jks
+*.keystore
+*.p12
+*.p8
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.pem
+**/ios_certs/
+**/android_certs/
+
+# Node
+node_modules/
+dist/
+build/
+deno.lock
+yarn.lock
+pnpm-lock.yaml
+
+# ===================
+# Backend (Supabase)
+# ===================
+
+# Supabase Edge Functions
+**/supabase/.output/
+**/supabase/.temp/
+**/supabase/.branches/
+**/supabase/functions/**/node_modules/
+.supabase
+
+# Supabase config (contains project-specific settings)
+backend/supabase/config.toml

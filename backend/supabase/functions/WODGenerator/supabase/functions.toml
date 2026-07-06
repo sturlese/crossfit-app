@@ -1,0 +1,3 @@
+[functions.testWODGenerator]
+verify_jwt = true  # Set to false only for development testing
+# Make sure the name matches your function's directory
