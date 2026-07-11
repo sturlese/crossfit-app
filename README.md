@@ -28,6 +28,7 @@ and track your streak — on iOS and Android.
 - [Documentation](#-documentation)
 - [Testing](#-testing)
 - [Security](#-security)
+- [FAQ](#-faq)
 - [Contributing](#-contributing)
 - [License](#-license)
 
@@ -127,6 +128,31 @@ See [Testing](./frontend/docs/testing.md) for the unit / integration / e2e break
   authenticated `proxyWODValidator`.
 
 See [Configuration](./frontend/docs/configuration.md) for the full setup.
+
+## ❓ FAQ
+
+**Why does the app need a development build instead of Expo Go?**
+Chalk depends on native modules that aren't included in the Expo Go client, so it runs
+via a custom [development build](https://docs.expo.dev/develop/development-builds/introduction/).
+See [Getting Started](./frontend/docs/getting-started.md) for the full flow.
+
+**Which AI model powers workout generation?**
+Google Gemini. It's never called from the device: the app talks to the authenticated
+`proxyWODValidator` Edge Function, which is the only path to the `WODGenerator` function
+where the `GEMINI_API_KEY` lives.
+
+**Is my workout data private?**
+Yes. Row Level Security scopes every row of user data (`user_settings`, `workout_history`
+and custom workouts) to its owner, and the app ships only the public Supabase **anon key**,
+so access is enforced server-side. Details in [Security](#-security).
+
+**Which languages are supported?**
+English, Spanish, French, Italian and Portuguese, via i18next. See
+[Internationalization](./frontend/docs/i18n.md).
+
+**What do I need to run it locally?**
+A Supabase project (URL + anon key) and, for AI generation, a Gemini key configured in the
+Edge Functions. Full setup lives in [Configuration](./frontend/docs/configuration.md).
 
 ## 🤝 Contributing
 
