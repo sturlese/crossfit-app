@@ -18,6 +18,19 @@ and track your streak — on iOS and Android.
 
 ---
 
+## Table of contents
+
+- [Overview](#overview)
+- [Features](#-features)
+- [Tech stack](#-tech-stack)
+- [Repository structure](#-repository-structure)
+- [Quick start](#-quick-start)
+- [Documentation](#-documentation)
+- [Testing](#-testing)
+- [Security](#-security)
+- [Contributing](#-contributing)
+- [License](#-license)
+
 ## Overview
 
 Chalk is a cross-platform fitness app built with **Expo / React Native**. It uses **Google
