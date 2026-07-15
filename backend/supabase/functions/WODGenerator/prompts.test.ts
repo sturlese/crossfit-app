@@ -23,6 +23,15 @@ Deno.test("extractJson strips markdown code fences", () => {
   assertEquals(extractJson('  {"a":1}  '), '{"a":1}');
 });
 
+Deno.test("extractJson strips unlabelled and differently-cased fences", () => {
+  // Bare ``` fence (no language label) — a very common LLM output.
+  assertEquals(extractJson('```\n{"a":1}\n```'), '{"a":1}');
+  // Uppercase / mixed-case label.
+  assertEquals(extractJson('```JSON\n{"a":1}\n```'), '{"a":1}');
+  // Ensure the parsed result round-trips through JSON.parse without throwing.
+  assertEquals(JSON.parse(extractJson('```\n{"a":1}\n```')), { a: 1 });
+});
+
 Deno.test("buildV1Prompt embeds the input workout as JSON", () => {
   const prompt = buildV1Prompt({ wodType: "AMRAP" });
   assertStringIncludes(prompt, '"wodType": "AMRAP"');

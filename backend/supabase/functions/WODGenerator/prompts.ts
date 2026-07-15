@@ -119,6 +119,6 @@ ${JSON.stringify({ ...(inputWod as Record<string, unknown>), language }, null, 2
 export const extractJson = (text: string): string =>
   text
     .trim()
-    .replace(/^```json\s*/, "")
+    .replace(/^```\w*\s*/, "")
     .replace(/```$/, "")
     .trim();
