@@ -75,6 +75,23 @@ describe('generateWOD', () => {
       expect(wod.timeCap! % wod.exercises.length).toBe(0);
     });
 
+    it('EMOM cap stays divisible by the actual exercise count on a small catalog', () => {
+      // Only two movement families are available, so selection returns 2
+      // exercises even though numExercises resolves to 3. The cap must divide
+      // the ACTUAL count, not the requested one, or the EMOM runs a partial
+      // final rotation. scriptedRng([3, 15]) -> numExercises 3, rawTimeCap 15.
+      const twoFamilies = [
+        exercise({ exercise_id: 1, name: 'Clean', tag: 'weightlifting' }),
+        exercise({ exercise_id: 2, name: 'Pull-up', tag: 'gymnastics', equipment: 'pull-up bar' }),
+      ];
+
+      const wod = generateWOD(twoFamilies, units, prefs({ wodType: 'EMOM' }), scriptedRng([3, 15]));
+
+      expect(wod.exercises).toHaveLength(2);
+      // Without the fix timeCap is 15 (ceil(15/3)*3), and 15 % 2 === 1.
+      expect(wod.timeCap! % wod.exercises.length).toBe(0);
+    });
+
     it('For Time sets rounds and no timeCap', () => {
       const wod = generateWOD(catalog, units, prefs({ wodType: 'For Time' }), minRng);
       expect(wod.rounds).toBe(3);

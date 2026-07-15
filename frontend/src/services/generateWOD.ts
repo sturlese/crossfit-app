@@ -90,12 +90,12 @@ const resolveParameters = (wodType: GeneratedWodType, rng: RandomSource): WodPar
   switch (wodType) {
     case 'AMRAP':
       return { numExercises, timeCap: rng.int(12, 20) };
-    case 'EMOM': {
-      const rawTimeCap = rng.int(10, 20);
-      // EMOM rotates one exercise per minute, so the cap must divide evenly.
-      const timeCap = Math.ceil(rawTimeCap / numExercises) * numExercises;
-      return { numExercises, timeCap };
-    }
+    case 'EMOM':
+      // EMOM rotates one exercise per minute, so the cap must divide evenly by
+      // the exercise count. The actual count is only known after selection (a
+      // small catalog may yield fewer than numExercises), so the cap is
+      // normalised in generateWOD rather than here.
+      return { numExercises, timeCap: rng.int(10, 20) };
     case 'For Time':
       return { numExercises, rounds: rng.int(3, 5) };
   }
@@ -185,11 +185,20 @@ export function generateWOD(
   const families = groupByFamily(available);
   const { numExercises, timeCap, rounds } = resolveParameters(userPrefs.wodType, rng);
   const selected = selectExercises(available, families, numExercises, rng);
+  const wodExercises = selected.map((entry) => enrichExercise(entry, userUnits, rng));
+
+  // Normalise the EMOM cap to the number of exercises actually selected, which
+  // may be fewer than requested when the catalog is small, so the WOD still
+  // rotates whole one-minute cycles.
+  const finalTimeCap =
+    userPrefs.wodType === 'EMOM' && timeCap !== undefined && wodExercises.length > 0
+      ? Math.ceil(timeCap / wodExercises.length) * wodExercises.length
+      : timeCap;
 
   return {
     wodType: userPrefs.wodType,
-    timeCap,
+    timeCap: finalTimeCap,
     rounds,
-    exercises: selected.map((entry) => enrichExercise(entry, userUnits, rng)),
+    exercises: wodExercises,
   };
 }
