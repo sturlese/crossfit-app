@@ -149,7 +149,7 @@ export class WodGenerationService implements IWodGenerationService {
       }
 
       return true;
-    }).map(this.catalogToTemplate);
+    }).map((entry) => this.catalogToTemplate(entry));
   }
 
   private catalogToTemplate(catalogEntry: any): ExerciseTemplate {

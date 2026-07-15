@@ -1,6 +1,6 @@
 import { WodGenerationService } from '../../../src/domain/services/WodGenerationService';
 import { WorkoutPreferences, WorkoutGenerationParams } from '../../../src/domain/models/Workout';
-import { createTestExerciseCatalog, createTestUserSettings } from '../../utils/testDataFactories';
+import { createTestExerciseCatalog, createTestExerciseCatalogEntry, createTestUserSettings } from '../../utils/testDataFactories';
 
 describe('WodGenerationService', () => {
   let service: WodGenerationService;
@@ -85,6 +85,39 @@ describe('WodGenerationService', () => {
       expect(result.workout.exercises.length).toBeLessThanOrEqual(4);
       expect(result.metadata.generatedAt).toBeInstanceOf(Date);
       expect(result.metadata.optimized).toBe(false);
+    });
+
+    it('should not crash when the catalog contains entries with a default_metric', async () => {
+      // Regression: catalogToTemplate was passed unbound to Array.map, so `this`
+      // was undefined and `this.mapMetricType(...)` threw for any exercise with a
+      // truthy default_metric — a shape real monostructural exercises (row/run) have.
+      const catalog = [
+        createTestExerciseCatalogEntry({
+          exercise_id: 1, name: 'Row', tag: 'monostructural', equipment: 'rower',
+          default_metric: 'cal', default_value: 20,
+        }),
+        createTestExerciseCatalogEntry({
+          exercise_id: 2, name: 'Back Squat', tag: 'weightlifting', equipment: 'barbell',
+        }),
+        createTestExerciseCatalogEntry({
+          exercise_id: 3, name: 'Pull-up', tag: 'gymnastics', equipment: 'bodyweight',
+        }),
+        createTestExerciseCatalogEntry({
+          exercise_id: 4, name: 'Run', tag: 'monostructural', equipment: 'none',
+          default_metric: 'meters', default_value: 400,
+        }),
+      ];
+
+      const params: WorkoutGenerationParams = {
+        preferences: { wodType: 'AMRAP', sex: 'M' },
+        userSettings: mockUserSettings,
+        exerciseCatalog: catalog,
+      };
+
+      const result = await service.generateWorkout(params);
+
+      expect(result.workout).toBeDefined();
+      expect(result.workout.exercises.length).toBeGreaterThanOrEqual(3);
     });
 
     it('should generate a valid EMOM workout', async () => {
