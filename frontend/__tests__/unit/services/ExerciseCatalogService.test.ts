@@ -199,6 +199,20 @@ describe('ExerciseCatalogService', () => {
       const filtered = filterExercises(exercises, 'gymnastics', 'Running');
       expect(filtered).toHaveLength(0);
     });
+
+    it('should not mutate the input array when no filters are applied', () => {
+      // With neither a category nor a search term, `filtered` aliases the input,
+      // so an in-place sort would reorder the caller's array. Use a local array
+      // whose order differs from the sorted order to detect the mutation.
+      const input = [
+        createMockExercise('1', { name: 'Zebra', tag: 'weightlifting' }),
+        createMockExercise('2', { name: 'Apple', tag: 'gymnastics' }),
+      ];
+
+      filterExercises(input, null, '');
+
+      expect(input.map((e) => e.name)).toEqual(['Zebra', 'Apple']);
+    });
   });
 
   describe('groupExercisesByCategory', () => {

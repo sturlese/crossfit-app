@@ -96,8 +96,10 @@ export const filterExercises = (
     filtered = filterExercisesBySearch(filtered, searchTerm);
   }
 
-  // Sort by name
-  return filtered.sort((a, b) => a.name.localeCompare(b.name));
+  // Sort by name. Sort a copy: when no category/search is applied, `filtered`
+  // still aliases the caller's `exercises` array, and Array.sort mutates in
+  // place — which would silently reorder a caller's (often memoized) source.
+  return [...filtered].sort((a, b) => a.name.localeCompare(b.name));
 };
 
 /**
