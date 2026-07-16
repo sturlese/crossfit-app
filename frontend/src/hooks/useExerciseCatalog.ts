@@ -5,7 +5,7 @@
  * Uses the existing exercise store with builder-specific filtering.
  */
 
-import { useState, useMemo, useCallback, useEffect } from 'react';
+import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import { useExercises, useAppStore } from '../store/store';
 import { ExerciseTag } from '../types/customWorkout';
 import {
@@ -63,14 +63,21 @@ export const useExerciseCatalog = (): UseExerciseCatalogResult => {
 
   const [selectedCategory, setSelectedCategory] = useState<ExerciseTag | null>(null);
   const [searchTerm, setSearchTerm] = useState('');
+  const attemptedSexRef = useRef<string | null>(null);
 
   useEffect(() => {
     const loadExercises = async () => {
-      if (exerciseCatalog.length > 0 || catalogLoading) return;
+      const userSex = settings?.sex || 'male';
 
+      if (exerciseCatalog.length > 0 || catalogLoading) return;
+      // An empty or failed response leaves the catalog empty, so the loading
+      // flag toggling back would re-enter this effect and retry forever. Only
+      // attempt the fetch once per sex.
+      if (attemptedSexRef.current === userSex) return;
+
+      attemptedSexRef.current = userSex;
       setCatalogLoading(true);
       try {
-        const userSex = settings?.sex || 'male';
         const { data, error } = await supabase
           .from('exercise_catalog_view')
           .select('*')
