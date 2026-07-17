@@ -77,7 +77,9 @@
     "save": "Salva",
     "discard": "Scarta",
     "saving": "Salvando...",
-    "workoutSaved": "Allenamento salvato nella cronologia"
+    "workoutSaved": "Allenamento salvato nella cronologia",
+    "confirmExit": "Uscire dall'allenamento?",
+    "confirmExitMessage": "Il tuo allenamento è ancora in corso e non sarà salvato nella tua cronologia."
   },
   "history": {
     "title": "Cronologia",
@@ -150,6 +152,7 @@
     "error": "Errore",
     "success": "Successo",
     "cancel": "Annulla",
+    "confirm": "Conferma",
     "delete": "Elimina",
     "ok": "OK",
     "yes": "Sì",

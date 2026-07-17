@@ -81,7 +81,9 @@
     "save": "Guardar",
     "discard": "Descartar",
     "saving": "Guardando...",
-    "workoutSaved": "Entreno guardado en historial"
+    "workoutSaved": "Entreno guardado en historial",
+    "confirmExit": "¿Salir del entreno?",
+    "confirmExitMessage": "Tu entreno sigue en curso y no se guardará en tu historial."
   },
   "history": {
     "title": "Historial",
@@ -154,6 +156,7 @@
     "error": "Error",
     "success": "Éxito",
     "cancel": "Cancelar",
+    "confirm": "Confirmar",
     "delete": "Eliminar",
     "ok": "OK",
     "yes": "Sí",

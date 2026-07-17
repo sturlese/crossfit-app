@@ -81,7 +81,9 @@
     "save": "Save",
     "discard": "Discard",
     "saving": "Saving...",
-    "workoutSaved": "Workout saved to history"
+    "workoutSaved": "Workout saved to history",
+    "confirmExit": "Exit Workout?",
+    "confirmExitMessage": "Your workout is still in progress and will not be saved to your history."
   },
   "history": {
     "title": "History",
@@ -154,6 +156,7 @@
     "error": "Error",
     "success": "Success",
     "cancel": "Cancel",
+    "confirm": "Confirm",
     "delete": "Delete",
     "ok": "OK",
     "yes": "Yes",
