@@ -94,7 +94,9 @@
     "save": "Sauvegarder",
     "discard": "Supprimer",
     "saving": "Sauvegarde...",
-    "workoutSaved": "Entraînement sauvegardé dans l'historique"
+    "workoutSaved": "Entraînement sauvegardé dans l'historique",
+    "confirmExit": "Quitter l'entraînement ?",
+    "confirmExitMessage": "Votre entraînement n'est pas terminé. Si vous quittez maintenant, il sera perdu et ne sera pas sauvegardé dans l'historique."
   },
   "history": {
     "title": "Historique",
@@ -167,6 +169,7 @@
     "error": "Erreur",
     "success": "Succès",
     "cancel": "Annuler",
+    "confirm": "Confirmer",
     "delete": "Supprimer",
     "ok": "OK",
     "yes": "Oui",
