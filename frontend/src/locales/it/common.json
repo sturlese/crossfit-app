@@ -79,7 +79,7 @@
     "saving": "Salvando...",
     "workoutSaved": "Allenamento salvato nella cronologia",
     "confirmExit": "Uscire dall'allenamento?",
-    "confirmExitMessage": "Il tuo allenamento è ancora in corso e non sarà salvato nella tua cronologia."
+    "confirmExitMessage": "L'allenamento non è terminato. Se esci ora, verrà scartato e non sarà salvato nella cronologia."
   },
   "history": {
     "title": "Cronologia",

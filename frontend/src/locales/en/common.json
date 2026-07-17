@@ -83,7 +83,7 @@
     "saving": "Saving...",
     "workoutSaved": "Workout saved to history",
     "confirmExit": "Exit Workout?",
-    "confirmExitMessage": "Your workout is still in progress and will not be saved to your history."
+    "confirmExitMessage": "Your workout is not finished. If you exit now, it will be discarded and won't be saved to your history."
   },
   "history": {
     "title": "History",

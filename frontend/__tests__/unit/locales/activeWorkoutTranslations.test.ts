@@ -32,14 +32,29 @@ describe('activeWorkout exit-confirmation translations', () => {
       expect(value.length).toBeGreaterThan(0);
     });
 
-    it('should not fall back to the raw key for any dialog string', () => {
-      const values = [
-        ...requiredActiveWorkoutKeys.map((k) => translations.activeWorkout[k]),
-        ...requiredCommonKeys.map((k) => translations.common[k]),
+    // Key presence alone would not catch the reported symptom, so resolve the
+    // keys through i18next the way the screen does: a missing key comes back
+    // as the key itself, which is what users were seeing in the dialog.
+    it('should resolve every dialog key through i18next', async () => {
+      const i18n = require('i18next').createInstance();
+      await i18n.init({
+        lng: lang,
+        fallbackLng: 'en',
+        ns: ['common'],
+        defaultNS: 'common',
+        resources: Object.fromEntries(
+          languageNames.map((l) => [l, { common: languages[l] }])
+        ),
+        interpolation: { escapeValue: false },
+      });
+
+      const dialogKeys = [
+        ...requiredActiveWorkoutKeys.map((k) => `activeWorkout.${k}`),
+        ...requiredCommonKeys.map((k) => `common.${k}`),
       ];
 
-      values.forEach((value) => {
-        expect(value).not.toMatch(/^(activeWorkout|common)\./);
+      dialogKeys.forEach((key) => {
+        expect(i18n.t(key)).not.toBe(key);
       });
     });
   });

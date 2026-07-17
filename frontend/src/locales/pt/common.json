@@ -79,7 +79,7 @@
     "saving": "Salvando...",
     "workoutSaved": "Treino salvo no histórico",
     "confirmExit": "Sair do treino?",
-    "confirmExitMessage": "Seu treino ainda está em andamento e não será salvo no seu histórico."
+    "confirmExitMessage": "O treino não terminou. Se você sair agora, ele será descartado e não será salvo no seu histórico."
   },
   "history": {
     "title": "Histórico",
